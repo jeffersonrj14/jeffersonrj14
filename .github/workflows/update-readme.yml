@@ -23,7 +23,7 @@ jobs:
           ruby-version: '3.3'
 
       - name: Generate README
-        run: ruby scripts/update-readme.rb
+        run: ruby update-readme.rb
 
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v5
